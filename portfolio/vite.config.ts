@@ -9,9 +9,11 @@ export default defineConfig(({ mode }) => ({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          react: ['react', 'react-dom'],
-          motion: ['framer-motion'],
+        // Vite 8 (rolldown) expects the function form, not the object form.
+        manualChunks(id: string) {
+          if (!id.includes('node_modules')) return;
+          if (id.includes('framer-motion')) return 'motion';
+          if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return 'react';
         },
       },
     },
