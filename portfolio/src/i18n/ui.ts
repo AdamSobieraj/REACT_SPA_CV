@@ -82,8 +82,8 @@ export const ui = {
   // --- Projekty ---
   'projects.title': { pl: 'Projekty', en: 'Projects' },
   'projects.subtitle': {
-    pl: 'Wyróżnione systemy produkcyjne oraz projekty open-source — od architektury agentów MCP po benchmarki RAG.',
-    en: 'Featured production systems and open-source projects — from MCP agent architecture to RAG benchmarking.',
+    pl: 'Wyróżnione systemy produkcyjne oraz projekty open-source — od ETL dokumentów przez RAG/MCP po agentów A2A/AG-UI i benchmarki parserów PDF.',
+    en: 'Featured production systems and open-source projects — from document ETL through RAG/MCP to A2A/AG-UI agents and PDF parser benchmarks.',
   },
   'projects.openSource': { pl: 'open source', en: 'open source' },
   'projects.github': { pl: 'Zobacz na GitHub', en: 'View on GitHub' },

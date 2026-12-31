@@ -48,45 +48,86 @@ export const cvData: LocalCvContent = {
 
   experience: [
     {
-      company: { pl: 'BNP Paribas', en: 'BNP Paribas' },
-      role: 'AI Engineer / Java Developer',
-      period: { pl: '06.2024 — obecnie', en: '06.2024 — Present' },
+      company: { pl: 'ŻABKA POLSKA (via ASTEK)', en: 'ŻABKA POLSKA (VIA ASTEK)' },
+      role: 'AI Engineer / Python Developer',
+      period: { pl: '10.2026 — obecnie', en: '10.2026 — Present' },
       location: { pl: 'Wrocław', en: 'Wrocław' },
       description: {
-        pl: 'Produkcyjne systemy AI dla bankowości: LLM, RAG i agenty w środowisku o wysokiej dostępności.',
-        en: 'Production AI systems for banking: LLM, RAG and agents in a high-availability environment.',
+        pl: 'Contract scanning & field-extraction POC na Azure (PoC / R&D, Agile / Scrum): skanowane umowy PDF zamieniane przez Azure Document Intelligence na Markdown, zapisywane w Cosmos DB, a workery Celery wyciągają pola kontraktu zgodnie ze specyfikacją pól w Excelu. Dostarczone z użyciem agentów AI do kodowania (GitHub Copilot, Claude Code), z pipeline’m wdrożeniowym Azure, stosem docker-compose i Infrastructure-as-Code.',
+        en: 'Contract scanning & field-extraction POC on Azure (PoC / R&D, Agile / Scrum): scanned contract PDFs converted to Markdown by Azure Document Intelligence, stored in Cosmos DB, with Celery workers extracting contract fields per an Excel field specification. Delivered with AI coding agents (GitHub Copilot, Claude Code), including the Azure deployment pipeline, docker-compose stack and Infrastructure-as-Code.',
       },
       highlights: [
         {
-          pl: 'End-to-end RAG pipeline’y do przetwarzania dokumentów — +45% trafności wyszukiwania',
-          en: 'End-to-end RAG pipelines for document processing — +45% retrieval accuracy',
+          pl: 'Zaprojektowany i zbudowany pipeline POC: skanowane umowy PDF → Azure Document Intelligence → Markdown → Cosmos DB',
+          en: 'Designed and built the POC pipeline: scanned contract PDFs → Azure Document Intelligence → Markdown → Cosmos DB',
         },
         {
-          pl: 'Inteligentni agenci LLM z tool usage i integracją MCP dla automatyzacji procesów bankowych',
-          en: 'LLM-based intelligent agents with tool usage and MCP integration for banking workflow automation',
+          pl: 'Workery Celery z multithreadingiem Pythona, ekstrahujące pola kontraktu wg specyfikacji pól w Excelu',
+          en: 'Celery workers with Python multithreading extracting contract fields per an Excel field specification',
         },
         {
-          pl: 'Integracje GPT-4/o1 i Claude w produkcji: 10 000+ zapytań dziennie, 99.5% uptime',
-          en: 'GPT-4/o1 and Claude integrations in production: 10,000+ queries/day, 99.5% uptime',
+          pl: 'Pipeline wdrożeniowy Azure, stos docker-compose i Infrastructure-as-Code dla środowiska Azure',
+          en: 'Azure deployment pipeline, docker-compose stack and Infrastructure-as-Code for the Azure environment',
         },
         {
-          pl: 'Semantic search na Qdrant + embeddings: -60% czasu wyszukiwania, +35% relevance',
-          en: 'Semantic search on Qdrant + embeddings: -60% search time, +35% relevance',
+          pl: 'Narzędzie benchmarkujące porównujące strategie chunkingu i konwertery PDF-to-Markdown (leaderboard metod)',
+          en: 'Benchmarking tool comparing chunking strategies and PDF-to-Markdown converters (leaderboard of methods)',
         },
         {
-          pl: 'Multi-agent systemy orkestrujące złożone zadania — -50% czasu przetwarzania ręcznego',
-          en: 'Multi-agent systems orchestrating complex tasks — -50% manual processing time',
+          pl: 'Testy end-to-end na maszynie Linux przez SSH; monitoring zachowania aplikacji i zasobów VM (CPU/pamięć)',
+          en: 'End-to-end testing on a Linux VM over SSH; monitored application behaviour and VM resource usage (CPU/memory)',
         },
         {
-          pl: 'Migracja legacy Java 11 → 21 (virtual threads): +40% wydajności, -40% długu technicznego',
-          en: 'Legacy Java 11 → 21 migration (virtual threads): +40% performance, -40% technical debt',
-        },
-        {
-          pl: 'Prompt optimization: -25% kosztów tokenów przy zachowaniu jakości',
-          en: 'Prompt optimization: -25% token costs while maintaining output quality',
+          pl: 'Rozwój z agentami AI do kodowania (GitHub Copilot, Claude Code): własne agenci, skills i instruction-driven workflows',
+          en: 'Development with AI coding agents (GitHub Copilot, Claude Code): custom agents, skills and instruction-driven workflows',
         },
       ],
-      tech: ['Python 3.11+', 'Java 21', 'Spring Boot 3.x', 'LangChain', 'MCP', 'Qdrant', 'PostgreSQL', 'AWS', 'Kafka', 'Docker', 'K8s'],
+      tech: ['Python', 'Celery', 'FastAPI', 'Pydantic', 'Azure Document Intelligence', 'Cosmos DB', 'Azure (pipelines, IaC)', 'Docker / docker-compose', 'Linux', 'SSH', 'GitHub Copilot', 'Claude Code', 'Excel field mapping', 'PDF / Markdown', 'Testcontainers'],
+    },
+    {
+      company: { pl: 'BNP Paribas', en: 'BNP Paribas' },
+      role: 'AI Engineer / Java Developer',
+      period: { pl: '06.2025 — 10.2026', en: '06.2025 — 10.2026' },
+      location: { pl: 'Wrocław', en: 'Wrocław' },
+      description: {
+        pl: 'AI-powered banking automation & agentic workflows — produkcyjne systemy AI dla bankowości, od POC do produkcji. Jednostowy właściciel komponentu RAG asystenta dla analityków systemów biznesowych: czat sięgający po kontekst z Jiry, Confluence, notatek i tooli MCP, agregujący informacje między źródłami w standardzie ISO 20022. Infrastruktura wewnętrzna przez interfejsy kompatybilne z AWS; Dell PowerScale przez SDK. Metodyka: Agile / Scrum.',
+        en: 'AI-powered banking automation & agentic workflows — production-grade AI systems for banking, from POC to production. Sole owner of the RAG component behind the assistant for business-systems analysts: a chat pulling context from Jira, Confluence, a note-taking application and MCP tools, aggregating information across sources under the ISO 20022 standard. Internal infrastructure via AWS-compatible interfaces; Dell PowerScale via SDK. Methodology: Agile / Scrum.',
+      },
+      highlights: [
+        {
+          pl: 'Jednostowy właściciel pełnego komponentu RAG: embeddings, wektoryzacja i semantic search po Jirze, Confluence, notatkach i dokumentach; integracje MCP, Jira, Confluence',
+          en: 'Sole owner of the full RAG component: embeddings, vectorization and semantic search over Jira, Confluence, notes and documents; MCP, Jira and Confluence communication',
+        },
+        {
+          pl: 'Agenticzny asystent czatowy dla analityków systemów biznesowych: tooli MCP i wiele źródeł wiedzy',
+          en: 'Agentic chat assistant for business-systems analysts: MCP tools and multiple knowledge sources',
+        },
+        {
+          pl: 'Przetwarzanie całych dokumentów razem z promptami i monitorowanie aktywności end-userów; standard ISO 20022',
+          en: 'Processed entire documents together with prompts and monitored end-user activity; ISO 20022 standard',
+        },
+        {
+          pl: 'Integracje Dell PowerScale przez SDK na wewnętrznej, kompatybilnej z AWS infrastrukturze',
+          en: 'Dell PowerScale integrations via SDK on internal, AWS-compatible infrastructure',
+        },
+        {
+          pl: 'OpenAI GPT-4/o1 i Anthropic Claude w produkcji; AI REST API (Spring Boot 3.x/4.x, Java 21, FastAPI)',
+          en: 'OpenAI GPT-4/o1 and Anthropic Claude integrated into production; AI REST APIs (Spring Boot 3.x/4.x, Java 21, FastAPI)',
+        },
+        {
+          pl: 'LLM guardrails dla wywołań agentów: limity, rate limity i restrykcje użycia przez wewnętrzny LLM gateway',
+          en: 'LLM guardrails for agent calls: quotas, rate limits and usage restrictions via the internal LLM gateway',
+        },
+        {
+          pl: 'Ewaluacja agentów z testami regresji: prompty testowe i golden outputs weryfikowane przy każdej zmianie',
+          en: 'Agent evaluation with regression checks: test prompts and golden outputs verified on every change',
+        },
+        {
+          pl: 'Utrzymanie aplikacji Java (legacy) podczas migracji do nowej platformy AI',
+          en: 'Maintained legacy Java applications during migration to the new AI-driven platform',
+        },
+      ],
+      tech: ['Python', 'Java 11/21', 'Spring Boot 3.x/4.x', 'FastAPI', 'Pydantic', 'OpenAI', 'Anthropic Claude', 'LangChain', 'MCP', 'Qdrant', 'RAG', 'Jira', 'Confluence', 'Dell PowerScale SDK', 'AWS-compatible infrastructure', 'ISO 20022', 'PostgreSQL', 'Kafka', 'Docker', 'Kubernetes', 'Liquibase', 'Testcontainers', 'OAuth 2.0'],
     },
     {
       company: { pl: 'Roche (farmacja)', en: 'Roche (Pharma)' },
@@ -361,8 +402,19 @@ export const cvData: LocalCvContent = {
         en: 'ISO RAG — one system, five components',
       },
       description: {
-        pl: 'Pięć repozytoriów tworzy jeden spójny system RAG do interpretacji standardów ISO 20022 / ISO 8583. Przepływ: pipeline dokumentów buduje bazy wiedzy, rdzeń MCP + RAG daje agencję i retrieval, ISO Insight to produkcyjny backend, React UI — front chatowy, a warstwa Kubernetes wdraża całość w jednym klastrze.',
-        en: 'Five repositories form one coherent RAG system for interpreting ISO 20022 / ISO 8583 standards. The flow: a document pipeline builds the knowledge bases, the MCP + RAG core provides the agents and retrieval, ISO Insight is the production backend, the React UI is the chat frontend, and the Kubernetes layer deploys the whole stack in a single cluster.',
+        pl: 'Pięć repozytoriów tworzy jeden spójny system RAG do interpretacji standardów ISO 20022 / ISO 8583. Łańcuch: document-to-markdown zamienia pliki źródłowe na Markdown w S3/MinIO, RagIngestion robi chunking + embeddingi do Qdranta, RagMcpServer wystawia bazę wiedzy jako tool\'e MCP, Copilot to wieloagentowy backend (LangGraph + Celery/Redis), a React UI — front czatu. Każdy komponent mówi z poprzednim wyłącznie przez sieć.',
+        en: 'Five repositories form one coherent RAG system for interpreting ISO 20022 / ISO 8583 standards. The chain: document-to-markdown turns source files into Markdown in S3/MinIO, RagIngestion chunks and embeds them into Qdrant, RagMcpServer exposes the knowledge base as MCP tools, the Copilot is the multi-agent backend (LangGraph + Celery/Redis), and the React UI is the chat frontend. Every component talks to the previous one only over the network.',
+      },
+    },
+    {
+      id: 'a2a-branch',
+      title: {
+        pl: 'Gałąź A2A / AG-UI — interoperacyjność agentów',
+        en: 'A2A / AG-UI branch — agent interoperability',
+      },
+      description: {
+        pl: 'Opcjonalna, równoległa ścieżka głównego łańcucha (lub zamiast warstwy Copilot + UI): AgentA2A wystawia agenta ReAct protokołem A2A (HTTP + gRPC), AgUiAdapter tłumaczy żądania AG-UI na wywołania A2A, a RagClient jest lekkim klientem czatu deweloperskiego do weryfikacji RAG. Każdy serwis jest samodzielny — rozmowa wyłącznie przez sieć.',
+        en: 'An optional parallel branch of the main chain (or a replacement for the Copilot + UI layer): AgentA2A serves a ReAct agent over the A2A protocol (HTTP + gRPC), the AgUiAdapter translates AG-UI requests into A2A calls, and RagClient is a lightweight developer chat client for validating RAG. Every service is self-contained — network-only communication.',
       },
     },
   ],
@@ -398,31 +450,60 @@ export const cvData: LocalCvContent = {
       groupId: 'iso-rag',
     },
     {
-      title: 'MCP Agent & RAG System',
+      title: 'RAG Ingestion — Chunking & Embeddings ETL',
       description: {
-        pl: 'Produkcjowo gotowy system agenta AI implementujący Model Context Protocol (MCP) z zaawansowanymi możliwościami RAG.',
-        en: 'Production-ready AI agent system implementing the Model Context Protocol (MCP) with advanced RAG capabilities.',
+        pl: 'Serwis ETL budujący bazę wiedzy ISO 20022: wczytuje Markdown z S3/MinIO, dzieli na chunki (4 strategie), liczy embeddings i zapisuje wektory z metadanymi w Qdrancie. Uruchamiany raz na nowy zbiór dokumentów.',
+        en: 'ETL service building the ISO 20022 knowledge base: loads Markdown from S3/MinIO, chunks it (4 strategies), computes embeddings and writes vectors with metadata to Qdrant. Run once per new document set.',
       },
       highlights: [
         {
-          pl: 'Pełna integracja MCP: orkestracja agentów i dynamiczne użycie narzędzi',
-          en: 'Full MCP integration: agent orchestration and dynamic tool usage',
+          pl: 'Cztery strategie chunkingu: fixed-size, sentence-based, semantic chunker i agentic (chunking sterowany LLM)',
+          en: 'Four chunking strategies: fixed-size, sentence-based, semantic chunker and agentic (LLM-driven chunking)',
         },
         {
-          pl: 'RAG pipeline: chunking dokumentów, embeddings, semantic search na Qdrant',
-          en: 'RAG pipeline: document chunking, embeddings, semantic search on Qdrant',
+          pl: 'Zestaw eksperymentów mierzący jakość i koszt każdej strategii; thesis pipeline: eksperymenty → statystyki → eksport CSV/LaTeX',
+          en: 'Experiment suite measuring the quality and cost of each strategy; thesis pipeline: experiments → statistics → CSV/LaTeX export',
         },
         {
-          pl: 'Multi-agent architecture: dekompozycja i wykonywanie zadań',
-          en: 'Multi-agent architecture: task decomposition and execution',
+          pl: 'Architektura heksagonalna (ports & adapters): kontrakty typing.Protocol, jeden composition root, fake implementations w testach',
+          en: 'Hexagonal (ports & adapters) architecture: typing.Protocol contracts, single composition root, fake implementations in tests',
         },
         {
-          pl: 'Integracje OpenAI GPT-4 + Anthropic Claude, serwer FastAPI',
-          en: 'OpenAI GPT-4 + Anthropic Claude integrations, FastAPI server',
+          pl: 'BM25 sparse index, maskowanie PII (structlog), metryki w Postgres lub JSONL — best-effort, brak bazy nie przerywa pipeline',
+          en: 'BM25 sparse index, PII masking (structlog), metrics in Postgres or JSONL — best-effort, a missing DB never breaks the pipeline',
         },
       ],
-      tech: ['Python', 'LangChain', 'OpenAI', 'Claude', 'Qdrant', 'FastAPI', 'Docker'],
-      url: 'https://github.com/AdamSobieraj/PYTHON-Agent-MCP',
+      tech: ['Python', 'LangChain', 'Qdrant', 'boto3', 'PostgreSQL', 'Pydantic', 'structlog'],
+      url: 'https://github.com/AdamSobieraj/PYTHON-RagIngestion',
+      openSource: true,
+      groupId: 'iso-rag',
+    },
+    {
+      title: 'RAG MCP Server (Retrieval)',
+      description: {
+        pl: 'Serwer MCP wystawiający bazę wiedzy ISO 20022 jako tool\'e: wyszukiwanie wektorowe/hybrydowe w Qdrancie oraz pobieranie dokumentów źródłowych z S3/MinIO. Serce całego łańcucha — konsumenci znają go tylko przez sieć.',
+        en: 'MCP server exposing the ISO 20022 knowledge base as tools: vector/hybrid search on Qdrant plus source-document retrieval from S3/MinIO. The heart of the chain — consumers know it only through the network.',
+      },
+      highlights: [
+        {
+          pl: 'Tool\'i MCP: query_knowledge_base (dense/hybrid, top_k, strategia) + get_s3_markdown_document(_range)',
+          en: 'MCP tools: query_knowledge_base (dense/hybrid, top_k, strategy) + get_s3_markdown_document(_range)',
+        },
+        {
+          pl: 'Hybrydne wyszukiwanie: dense + sparse BM25 scalane algorytmem RRF',
+          en: 'Hybrid retrieval: dense + sparse BM25 fused with RRF',
+        },
+        {
+          pl: 'Jeden kod serwera, trzy transports (stdio / HTTP streamable / SSE) wybierane flagami CLI',
+          en: 'One server codebase, three transports (stdio / HTTP streamable / SSE) selected via CLI flags',
+        },
+        {
+          pl: 'SSRF guard na URL-ach, maskowanie PII, metryki per-turn w Postgres lub JSONL',
+          en: 'SSRF guard on URLs, PII masking, per-turn metrics in Postgres or JSONL',
+        },
+      ],
+      tech: ['Python', 'FastMCP', 'Qdrant', 'S3/MinIO', 'PostgreSQL', 'pydantic-settings', 'structlog'],
+      url: 'https://github.com/AdamSobieraj/PYTHON-RagMcpServer',
       openSource: true,
       groupId: 'iso-rag',
     },
@@ -485,6 +566,89 @@ export const cvData: LocalCvContent = {
       groupId: 'iso-rag',
     },
     {
+      title: 'A2A Agent — ReAct (Google ADK)',
+      description: {
+        pl: 'Agent ReAct (google-adk) korzystający z tool\'i MCP serwera RagMcpServer, wystawiony przez protokół A2A: HTTP (JSON-RPC + REST) i gRPC (1.0 + kompatybilne 0.3). Samodzielny serwis — rozmawia z resztą platformy wyłącznie przez sieć.',
+        en: 'ReAct agent (google-adk) using the RagMcpServer MCP tools, served over the A2A protocol: HTTP (JSON-RPC + REST) and gRPC (1.0 + compatible 0.3). Self-contained service — talks to the rest of the platform only over the network.',
+      },
+      highlights: [
+        {
+          pl: 'Protokół A2A: JSON-RPC, REST oraz gRPC 1.0 z endpointem kompatybilnym 0.3',
+          en: 'A2A protocol: JSON-RPC, REST and gRPC 1.0 with a compatible 0.3 endpoint',
+        },
+        {
+          pl: 'Agent ReAct (google-adk) z toolami MCP; metryki w Postgres, tracing w Langfuse',
+          en: 'ReAct agent (google-adk) with MCP tools; metrics in Postgres, tracing in Langfuse',
+        },
+        {
+          pl: 'Architektura heksagonalna: ports (typing.Protocol) bez importów infrastruktury, adapters jako jedyna warstwa vendor SDK',
+          en: 'Hexagonal architecture: ports (typing.Protocol) with zero infrastructure imports, adapters as the only vendor-SDK layer',
+        },
+        {
+          pl: 'Composition root (bootstrap.py): config → adapters → Depends → app factory — jedyne miejsce składania implementacji',
+          en: 'Composition root (bootstrap.py): config → adapters → Depends → app factory — the single place wiring implementations',
+        },
+      ],
+      tech: ['Python', 'Google ADK', 'A2A', 'MCP', 'gRPC', 'FastAPI', 'PostgreSQL', 'Langfuse'],
+      url: 'https://github.com/AdamSobieraj/PYTHON-AgentA2A',
+      openSource: true,
+      groupId: 'a2a-branch',
+    },
+    {
+      title: 'RAG Client — LangGraph Developer Chat',
+      description: {
+        pl: 'Interaktywny klient czatu deweloperskiego: agent LangGraph ReAct (ChatOpenAI + tools) wywołujący tool\'i bazy wiedzy przez MCP (HTTP / SSE / stdio). Weryfikacja RAG bez frontendu.',
+        en: 'Interactive developer chat client: a LangGraph ReAct agent (ChatOpenAI + tools) invoking the knowledge-base tools over MCP (HTTP / SSE / stdio). RAG validation without a frontend.',
+      },
+      highlights: [
+        {
+          pl: 'Agent LangGraph ReAct pobierający tool\'i MCP w runtime',
+          en: 'LangGraph ReAct agent fetching MCP tools at runtime',
+        },
+        {
+          pl: 'Trany transportsów MCP konfigurowalny envem: HTTP, SSE lub stdio (lokalny subprocess)',
+          en: 'MCP transport configurable via env: HTTP, SSE or stdio (local subprocess)',
+        },
+        {
+          pl: 'Metryki per-turn best-effort: Postgres albo JSONL — brak bazy nie przerywa czatu',
+          en: 'Best-effort per-turn metrics: Postgres or JSONL — a missing DB never interrupts the chat',
+        },
+      ],
+      tech: ['Python', 'LangGraph', 'MCP', 'PostgreSQL'],
+      url: 'https://github.com/AdamSobieraj/PYTHON-RagClient',
+      openSource: true,
+      groupId: 'a2a-branch',
+    },
+    {
+      title: 'AG-UI → A2A Adapter',
+      description: {
+        pl: 'Standalone adapter FastAPI tłumaczący żądania protokołu AG-UI (RunAgentInput) na wywołania A2A wobec agenta AgentA2A; odpowiedź zwracana jako strumień SSE lub NDJSON — wybór po nagłówku Accept.',
+        en: 'Standalone FastAPI adapter translating AG-UI protocol requests (RunAgentInput) into A2A calls against the AgentA2A agent; responses streamed as SSE or NDJSON — selected by the Accept header.',
+      },
+      highlights: [
+        {
+          pl: 'Most A2A → AG-UI: normalizacja stanów zadania i mapowanie eventów protokołu',
+          en: 'A2A → AG-UI bridge: task-state normalization and protocol event mapping',
+        },
+        {
+          pl: 'Strumieniowanie SSE lub NDJSON wg nagłówka Accept',
+          en: 'SSE or NDJSON streaming selected by the Accept header',
+        },
+        {
+          pl: 'SSRF guard na cel A2A; maskowanie PII/secrets przed trafieniem do logu (processor structlog)',
+          en: 'SSRF guard on the A2A target; PII/secret masking before they reach the log (structlog processor)',
+        },
+        {
+          pl: 'Request-id middleware, mapowanie domain errors → HTTP, /healthz + /readyz',
+          en: 'Request-id middleware, domain-error → HTTP mapping, /healthz + /readyz',
+        },
+      ],
+      tech: ['Python', 'FastAPI', 'AG-UI', 'A2A', 'Pydantic', 'structlog'],
+      url: 'https://github.com/AdamSobieraj/PYTHON-AgUiAdapter',
+      openSource: true,
+      groupId: 'a2a-branch',
+    },
+    {
       title: 'ISO RAG — Kubernetes Infrastructure',
       description: {
         pl: 'Warstwa wdrożeniowa systemu ISO Insight — cały stos (UI, backend, workery, agent MCP, Qdrant, MinIO, PostgreSQL, Redis) w jednym klastrze Kubernetes; samo pakowanie i orkiestracja, bez kodu aplikacyjnego.',
@@ -511,33 +675,32 @@ export const cvData: LocalCvContent = {
       tech: ['Kubernetes', 'Kustomize', 'Docker', 'cert-manager', 'Qdrant', 'MinIO', 'PostgreSQL', 'Redis', 'kubectl', 'GNU Make'],
       url: 'https://github.com/AdamSobieraj/INFRA-RAG-kubernetes',
       openSource: true,
-      groupId: 'iso-rag',
     },
     {
-      title: 'RAG Testing & Evaluation Platform',
+      title: 'PDF Parse Bench — Parser Benchmark',
       description: {
-        pl: 'Platforma testująca i porównująca jakość systemów RAG — benchmarki, metryki, leaderboard.',
-        en: 'Platform for testing and benchmarking RAG systems — metrics, leaderboards, A/B comparisons.',
+        pl: 'Modularna platforma benchmarkująca parsery PDF (marker, docling, kreuzberg, pymupdf4llm, markitdown, azure, mineru) pod kątem budowy systemów RAG: jakość Markdown i tabel, czas, OCR skanów, CPU vs GPU.',
+        en: 'Modular benchmark platform comparing PDF parsers (marker, docling, kreuzberg, pymupdf4llm, markitdown, azure, mineru) for building RAG systems: Markdown and table quality, timing, OCR on scans, CPU vs GPU.',
       },
       highlights: [
         {
-          pl: 'Automatyzowany framework testowy do oceny pipeline’ów RAG',
-          en: 'Automated testing framework for RAG pipeline evaluation',
+          pl: 'Uniformny interfejs BaseDocumentParser — fair porównanie parserów plug-and-play',
+          en: 'Uniform BaseDocumentParser interface — fair, plug-and-play parser comparison',
         },
         {
-          pl: 'Leaderboard: trafność odczytu, latency, relewancja',
-          en: 'Leaderboard: retrieval accuracy, latency, relevance',
+          pl: 'Porównanie side-by-side: jakość Markdown, radzenie sobie z tabelami, liczenie znaków/elementów',
+          en: 'Side-by-side comparison: Markdown quality, table handling, character/element counts',
         },
         {
-          pl: 'A/B testy: modele embeddings, rozmiary chunków, strategie odzyskiwania',
-          en: 'A/B testing: embedding models, chunk sizes, retrieval strategies',
+          pl: 'Czas z precyzją milisekundową; testy OCR na skanach; benchmark CPU vs GPU dla Doclinga',
+          en: 'Millisecond-precision timing; OCR tests on scanned PDFs; CPU vs GPU benchmark for Docling',
         },
         {
-          pl: 'Efekt: zmniejszenie halucynacji i +30–40% trafności odpowiedzi',
-          en: 'Result: fewer hallucinations and +30–40% answer accuracy',
+          pl: 'Ciężłe zależności ML parserów instalowane ad-hoc — rdzeń lean (langchain-core + psutil), testy logiki w CI',
+          en: 'Heavy ML parser deps installed ad-hoc — lean core (langchain-core + psutil), logic tests in CI',
         },
       ],
-      tech: ['Python', 'Streamlit', 'Pandas', 'Matplotlib', 'LLM APIs'],
+      tech: ['Python', 'Docling', 'Marker', 'PyMuPDF4LLM', 'MinerU', 'MarkItDown', 'Azure AI Document Intelligence', 'Kreuzberg'],
       url: 'https://github.com/AdamSobieraj/PYTHON-leaderboard',
       openSource: true,
     },
